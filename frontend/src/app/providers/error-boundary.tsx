@@ -5,10 +5,7 @@ interface ErrorBoundaryState {
   hasError: boolean
 }
 
-export class AppErrorBoundary extends Component<
-  PropsWithChildren,
-  ErrorBoundaryState
-> {
+export class AppErrorBoundary extends Component<PropsWithChildren, ErrorBoundaryState> {
   state: ErrorBoundaryState = {
     hasError: false,
   }

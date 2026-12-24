@@ -6,18 +6,9 @@ interface ContentLoaderProps {
 
 export function ContentLoader({ rows = 4 }: ContentLoaderProps) {
   return (
-    <div
-      role="status"
-      aria-label="Loading content"
-      className="space-y-4"
-    >
+    <div role="status" aria-label="Loading content" className="space-y-4">
       {Array.from({ length: rows }, (_, index) => (
-        <Skeleton
-          key={index}
-          className={`h-4 ${
-            index % 2 === 0 ? 'w-full' : 'w-4/5'
-          }`}
-        />
+        <Skeleton key={index} className={`h-4 ${index % 2 === 0 ? 'w-full' : 'w-4/5'}`} />
       ))}
     </div>
   )

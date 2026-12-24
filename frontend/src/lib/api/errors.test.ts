@@ -21,9 +21,7 @@ describe('API error normalisation', () => {
 
     expect(result.message).toBe('Validation failed.')
     expect(result.status).toBe(422)
-    expect(result.validationErrors.email).toEqual([
-      'The email address is invalid.',
-    ])
+    expect(result.validationErrors.email).toEqual(['The email address is invalid.'])
     expect(result.isNetworkError).toBe(false)
   })
 

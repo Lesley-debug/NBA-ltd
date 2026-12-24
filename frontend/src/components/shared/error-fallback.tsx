@@ -13,17 +13,11 @@ export function ErrorFallback({ onRetry }: ErrorFallbackProps) {
       role="alert"
       className="flex min-h-screen flex-col items-center justify-center gap-4 bg-background px-6 text-center text-foreground"
     >
-      <h1 className="text-2xl font-semibold">
-        {t('errors.general.title')}
-      </h1>
+      <h1 className="text-2xl font-semibold">{t('errors.general.title')}</h1>
 
-      <p className="text-muted-foreground">
-        {t('errors.general.description')}
-      </p>
+      <p className="text-muted-foreground">{t('errors.general.description')}</p>
 
-      <Button onClick={onRetry}>
-        {t('errors.general.retry')}
-      </Button>
+      <Button onClick={onRetry}>{t('errors.general.retry')}</Button>
     </main>
   )
 }
