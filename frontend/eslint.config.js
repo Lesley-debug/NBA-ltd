@@ -6,9 +6,9 @@ import tseslint from 'typescript-eslint'
 import { defineConfig, globalIgnores } from 'eslint/config'
 
 export default defineConfig([
-  globalIgnores(["dist"]),
+  globalIgnores(['dist']),
   {
-    files: ["**/*.{ts,tsx}"],
+    files: ['**/*.{ts,tsx}'],
     extends: [
       js.configs.recommended,
       tseslint.configs.recommended,
@@ -19,21 +19,18 @@ export default defineConfig([
       globals: globals.browser,
     },
     rules: {
-      "react-refresh/only-export-components": [
-        "error",
-        { allowConstantExport: true },
-      ],
+      'react-refresh/only-export-components': ['error', { allowConstantExport: true }],
     },
   },
 
   {
     files: [
-      "src/components/ui/badge.tsx",
-      "src/components/ui/button.tsx",
-      "src/components/ui/tabs.tsx",
+      'src/components/ui/badge.tsx',
+      'src/components/ui/button.tsx',
+      'src/components/ui/tabs.tsx',
     ],
     rules: {
-      "react-refresh/only-export-components": "off",
+      'react-refresh/only-export-components': 'off',
     },
   },
-]);
+])
