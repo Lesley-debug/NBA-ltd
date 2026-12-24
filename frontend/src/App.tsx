@@ -1,9 +1,8 @@
+import { RouterProvider } from 'react-router'
+import { router } from '@/app/router'
+
 function App() {
-  return (
-    <main className="min-h-screen bg-background text-foreground">
-      {/* Application shell will be configured in the foundation phase. */}
-    </main>
-  )
+  return <RouterProvider router={router} />
 }
 
 export default App
